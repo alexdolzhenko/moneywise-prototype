@@ -1,0 +1,148 @@
+/* General page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f8;
+    color: #17324d;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+button {
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #17324d;
+}
+
+/* Pages */
+.page {
+    display: none;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* Forms */
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input[type="number"],
+input[type="text"] {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    margin: 4px 0 10px;
+}
+
+progress {
+    width: 100%;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    font-size: 12px;
+}
+
+
+/* ---------- Extra styling ---------- */
+
+body {
+    background: linear-gradient(180deg, #ddf3ef, #f4f7f8 320px);
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(135deg, #17324d, #087e8b);
+    color: white;
+    border-radius: 18px;
+    padding: 8px;
+    margin-bottom: 16px;
+}
+
+nav button {
+    background-color: white;
+    color: #17324d;
+    border-radius: 20px;
+}
+
+nav button.active {
+    background-color: #f2b84b;
+    font-weight: bold;
+}
+
+nav button.active:hover {
+    color: white;
+    background-color: #17324d;
+}
+
+button {
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+.page {
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(23, 50, 77, 0.12);
+}
+
+.balance {
+    background-color: #17324d;
+    color: white;
+    border-radius: 14px;
+    padding: 18px;
+}
+
+.balance strong {
+    display: block;
+    font-size: 40px;
+    color: #f2b84b;
+}
+
+input[type="number"],
+input[type="text"] {
+    border: 2px solid #dce5e8;
+    border-radius: 8px;
+}
+
+progress {
+    height: 18px;
+    accent-color: #087e8b;
+}
+
+/* Only show the result boxes when they have text */
+p[id$="Result"]:not(:empty) {
+    background-color: #ddf3ef;
+    border-left: 5px solid #087e8b;
+    border-radius: 8px;
+    padding: 12px;
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MoneyWise</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>MoneyWise</h1>
+        <p>Demo only - no real money</p>
+    </header>
+
+    <nav>
+        <button data-page="home" onclick="showPage('home')">Home</button>
+        <button data-page="plan" onclick="showPage('plan')">Plan</button>
+        <button data-page="learn" onclick="showPage('learn')">Learn</button>
+        <button data-page="goals" onclick="showPage('goals')">Goals</button>
+        <button data-page="privacy" onclick="showPage('privacy')">Privacy</button>
+    </nav>
+
+    <main>
+
+        <!-- Home page -->
+        <section id="home" class="page">
+            <h2>Hi, Maya</h2>
+            <p class="balance">Your practice balance <strong>£18.00</strong></p>
+
+            <h3>Can I afford it?</h3>
+            <label for="price">Price (£)</label>
+            <input type="number" id="price" min="0" step="0.01">
+            <button onclick="checkPrice()">Check</button>
+            <p id="priceResult"></p>
+        </section>
+
+        <!-- Plan page -->
+        <section id="plan" class="page">
+            <h2>Plan your £45</h2>
+
+            <label for="travel">Travel (£)</label>
+            <input type="number" id="travel" min="0" value="20">
+
+            <label for="savings">Savings (£)</label>
+            <input type="number" id="savings" min="0" value="10">
+
+            <label for="spending">Spending (£)</label>
+            <input type="number" id="spending" min="0" value="15">
+
+            <button onclick="checkPlan()">Check plan</button>
+            <p id="planResult"></p>
+        </section>
+
+        <!-- Learn page -->
+        <section id="learn" class="page">
+            <h2>Money challenge</h2>
+            <p>You have £20. A game costs £8 and you want to save £10. What would you do?</p>
+
+            <button onclick="answer('buy')">Buy now</button>
+            <button onclick="answer('save')">Save first</button>
+            <button onclick="answer('compare')">Compare prices</button>
+            <p id="answerResult"></p>
+        </section>
+
+        <!-- Goals page -->
+        <section id="goals" class="page">
+            <h2>Savings goal</h2>
+            <p id="goalText"></p>
+            <progress id="goalBar" max="100"></progress>
+
+            <h3>Set a new goal</h3>
+            <label for="goalName">Saving for</label>
+            <input type="text" id="goalName">
+
+            <label for="goalTarget">Target (£)</label>
+            <input type="number" id="goalTarget" min="1">
+
+            <button onclick="newGoal()">Save goal</button>
+            <p id="goalError"></p>
+        </section>
+
+        <!-- Privacy page -->
+        <section id="privacy" class="page">
+            <h2>Sharing settings</h2>
+            <p>Choose what a trusted adult can see. This is a demo, so nothing is sent.</p>
+
+            <label><input type="checkbox"> Learning progress</label>
+            <label><input type="checkbox"> Savings goal progress</label>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Student prototype. Not a bank or financial advice.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
